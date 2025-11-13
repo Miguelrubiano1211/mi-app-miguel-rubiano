@@ -17,7 +17,7 @@ Aplicación móvil de portfolio personal desarrollada con React Native, TypeScri
 ## 🛠️ Tecnologías Utilizadas
 
 - React Native 0.81.5
-- Expo ~54.0.20
+- Expo ~54.0.23
 - TypeScript ~5.9.2
 - NativeWind 2.0.11
 - TailwindCSS 3.3.2
